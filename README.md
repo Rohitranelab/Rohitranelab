@@ -1,91 +1,154 @@
-# Rohit Rane's GitHub Portfolio  
+<h1 align="center">Hi 👋, I'm Rohit Rane</h1>
+<h3 align="center">Aspiring Machine Learning Engineer | MLOps Enthusiast | Python Developer from India 🇮🇳</h3>
 
-Welcome to my GitHub! I'm **Rohit Rane**, a **Data Analyst** with a strong foundation in data analysis, visualization, and problem-solving.  
-Here, you’ll find a collection of my projects that showcase my skills in Data Analysis, Visualization, SQL, and Machine Learning.
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Rohitranelab&label=Profile%20Views&color=0e75b6&style=flat" alt="profile-views" />
+</p>
 
----
-
-## 🌐 Visit my GitHub Profile  
-🔗 https://github.com/Rohitranelab  
-
----
-
-## 📊 Data Analysis & Visualization Projects  
-
-### 📈 Sales Data Analysis Dashboard  
-- Built using **Advanced Excel**  
-- Analyzed 1,000+ records across multiple countries  
-- Created interactive dashboards using Pivot Tables & charts  
-- Identified top products contributing 60%+ of total profit  
+<img align="right" alt="Machine Learning" width="400" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif">
 
 ---
 
-### 👥 HR Data Insights Dashboard  
-- Developed using **Power BI**  
-- Analyzed ~700 HR records (Kaggle dataset)  
-- Visualized attrition trends, gender diversity, and performance  
-- Delivered insights to improve HR decision-making  
+## 🚀 About Me
+
+- 🎓 Bachelor of Science in Computer Science (2023–2026)
+- 🤖 Passionate about **Machine Learning, MLOps, and Artificial Intelligence**
+- 🌱 Currently learning **Deep Learning, AWS, LangChain & Generative AI**
+- 🔭 Currently working on **Movie Recommendation System** and **Predictive Maintenance System**
+- 💬 Ask me about **Python, Machine Learning, SQL, FastAPI, Docker, MLflow, DVC**
+- 📫 Reach me at **rohit.rane.996@gmail.com**
+- ⚡ Fun Fact: *I enjoy building production-ready ML applications.*
 
 ---
 
-## 🤖 Machine Learning Projects  
+## 🌐 Connect With Me
 
-### 💻 Laptop Price Prediction System  
-- Built using **Python & Machine Learning**  
-- Trained on 16,000+ records  
-- Performed EDA, preprocessing, and feature engineering  
-- Identified key factors affecting laptop pricing  
+<p align="left">
+<a href="https://www.linkedin.com/in/rohit-rane-32b73230a/" target="blank">
+<img src="https://skillicons.dev/icons?i=linkedin" height="45"/>
+</a>
 
----
+<a href="https://github.com/Rohitranelab" target="blank">
+<img src="https://skillicons.dev/icons?i=github" height="45"/>
+</a>
 
-## 🗄️ Database Projects  
-
-### 🎟️ Movie Ticket Booking System  
-- Developed using **MySQL**  
-- Designed database schema and ER diagrams  
-- Used SQL (JOINs, subqueries, views, window functions)  
-- Generated insights like booking trends and top users  
+<a href="mailto:rohit.rane.996@gmail.com">
+<img src="https://skillicons.dev/icons?i=gmail" height="45"/>
+</a>
+</p>
 
 ---
 
-## 🛠️ Skills & Tools  
+# 🚀 Featured Projects
 
-- **Programming:** Python  
-- **Libraries:** NumPy, Pandas, Matplotlib, Seaborn  
-- **Database:** MySQL  
-- **Visualization:** Power BI, Advanced Excel  
-- **Core Skills:** Data Cleaning, EDA, Dashboard Creation  
+## 🤖 Machine Learning
 
----
+- 💻 **Laptop Price Prediction System**
+  - End-to-end regression project using Scikit-Learn
+  - Feature Engineering
+  - Hyperparameter Tuning
+  - Model Evaluation
 
-## 📜 Certifications  
+- 🏏 **IPL Match Outcome Prediction**
+  - 150K+ Ball-by-Ball Records
+  - Classification Models
+  - 91% Accuracy
 
-### 🏢 Deloitte Australia Data Analytics Job Simulation  
-- Built dashboards using Tableau  
-- Performed business data analysis  
-
-### 🏢 Tata Group Data Analytics Job Simulation  
-- Conducted EDA using AI tools  
-- Designed AI-driven predictive strategies  
-
----
-
-## 🎓 Education  
-🎓 Bachelor of Science in Computer Science  
-📍 Model College of Science & Commerce (2023 – Present)  
+- 👥 **Customer Churn Prediction**
+  - Customer Behavior Analysis
+  - Feature Engineering
+  - 92% Accuracy
 
 ---
 
-## 🎯 Career Objective  
-To start my career as a **Data Analyst**, apply my analytical skills to real-world problems, and continuously grow in the field of data analytics.
+## 🚀 MLOps Projects
+
+- 🎬 **Movie Recommendation System**
+  - FastAPI
+  - Docker
+  - MongoDB
+  - DVC
+  - MLflow
+
+- 🔧 **Predictive Maintenance System**
+  - End-to-End ML Pipeline
+  - Docker
+  - MongoDB
+  - MLflow
+  - DVC
 
 ---
 
-## 🤝 Connect With Me  
+## 📚 Currently Learning
 
-- 📧 Email: rohit.rane.996@gmail.com  
-- 🔗 LinkedIn: https://www.linkedin.com/in/rohit-rane-32b73230a/  
+- Deep Learning
+- Computer Vision
+- NLP
+- LangChain
+- RAG
+- Generative AI
+- AWS Cloud
 
 ---
 
-⭐ *I’m open to opportunities and collaborations. Feel free to connect with me!*  
+# 🛠️ Languages & Tools
+
+<p align="left">
+
+<img src="https://skillicons.dev/icons?i=python" />
+<img src="https://skillicons.dev/icons?i=mysql" />
+<img src="https://skillicons.dev/icons?i=mongodb" />
+<img src="https://skillicons.dev/icons?i=git" />
+<img src="https://skillicons.dev/icons?i=github" />
+<img src="https://skillicons.dev/icons?i=docker" />
+<img src="https://skillicons.dev/icons?i=fastapi" />
+
+</p>
+
+### Machine Learning
+
+- Scikit-Learn
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- MLflow
+- DVC
+
+---
+
+# 📊 GitHub Statistics
+
+<p align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Rohitranelab&show_icons=true&theme=tokyonight"/>
+
+<img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=Rohitranelab&theme=tokyonight"/>
+
+</p>
+
+<p align="center">
+
+<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rohitranelab&layout=compact&theme=tokyonight"/>
+
+</p>
+
+---
+
+# 📈 Contribution Graph
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Rohitranelab&theme=tokyo-night"/>
+
+</p>
+
+---
+
+<h3 align="center">
+⭐ Thanks for visiting my profile! ⭐
+</h3>
+
+<h4 align="center">
+Let's connect and build something amazing together 🚀
+</h4>
