@@ -41,42 +41,20 @@
 
 # 🚀 Featured Projects
 
-## 🤖 Machine Learning
+### 📊 Machine Learning Projects
 
-- 💻 **Laptop Price Prediction System**
-  - End-to-end regression project using Scikit-Learn
-  - Feature Engineering
-  - Hyperparameter Tuning
-  - Model Evaluation
+- **[Laptop Price Prediction System](https://github.com/Rohitranelab/Laptop-Price-Predictor-Analysis)**: An end-to-end machine learning project that predicts laptop prices using regression models, featuring data preprocessing, feature engineering, model evaluation, and a web-based prediction interface.
 
-- 🏏 **IPL Match Outcome Prediction**
-  - 150K+ Ball-by-Ball Records
-  - Classification Models
-  - 91% Accuracy
-
-- 👥 **Customer Churn Prediction**
-  - Customer Behavior Analysis
-  - Feature Engineering
-  - 92% Accuracy
+- **[Customer Churn Prediction](https://github.com/Rohitranelab/Machine-Learning-Projects/tree/main/churn-prediction)**: A classification project that predicts customer churn by analyzing customer behavior, applying feature engineering, and evaluating model performance for business insights.
 
 ---
 
-## 🚀 MLOps Projects
+### ⚙️ MLOps Projects
 
-- 🎬 **Movie Recommendation System**
-  - FastAPI
-  - Docker
-  - MongoDB
-  - DVC
-  - MLflow
+- **[Movie Recommendation System](https://github.com/Rohitranelab/movie_recommendation_system)**: An end-to-end MLOps project that recommends similar movies using content-based filtering, with FastAPI, MongoDB, Docker, MLflow, and DVC for production-ready deployment.
 
-- 🔧 **Predictive Maintenance System**
-  - End-to-End ML Pipeline
-  - Docker
-  - MongoDB
-  - MLflow
-  - DVC
-
+- **[Predictive Maintenance System](https://github.com/Rohitranelab/ml-predictive-maintenance)**: An end-to-end MLOps solution that predicts machine failures using sensor data, featuring automated ML pipelines, FastAPI, Docker, MongoDB, MLflow, and DVC.
+ 
 ---
 
 ## 📚 Currently Learning
