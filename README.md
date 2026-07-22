@@ -163,4 +163,3 @@ An end-to-end MLOps solution that predicts machine failures using sensor data, f
 <h4 align="center">
 Let's connect and build something amazing together 🚀
 </h4>
-```
