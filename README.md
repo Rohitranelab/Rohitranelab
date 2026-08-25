@@ -94,9 +94,7 @@ An end-to-end MLOps solution that predicts machine failures using sensor data, f
 
 # 📚 Currently Learning
 
-- 🧠 Deep Learning
 - 👁️ Computer Vision
-- 📝 Natural Language Processing (NLP)
 - 🔗 LangChain
 - 📖 Retrieval-Augmented Generation (RAG)
 - 🤖 Generative AI
@@ -133,17 +131,11 @@ An end-to-end MLOps solution that predicts machine failures using sensor data, f
 # 📊 GitHub Statistics
 
 <p align="center">
-
 <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Rohitranelab&show_icons=true&theme=tokyonight"/>
-
 <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=Rohitranelab&theme=tokyonight"/>
-
 </p>
-
 <p align="center">
-
 <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rohitranelab&layout=compact&theme=tokyonight"/>
-
 </p>
 
 ---
@@ -151,9 +143,7 @@ An end-to-end MLOps solution that predicts machine failures using sensor data, f
 # 📈 Contribution Graph
 
 <p align="center">
-
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Rohitranelab&theme=tokyo-night"/>
-
 </p>
 
 ---
